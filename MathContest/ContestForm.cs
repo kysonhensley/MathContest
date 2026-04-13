@@ -1,3 +1,5 @@
+
+
 namespace MathContest
 {
     public partial class ContestForm : Form
@@ -62,6 +64,7 @@ namespace MathContest
 
         private void NameTextBox_TextChanged(object sender, EventArgs e)
         {
+            NewStudent();
             ValidateFields();
         }
 
@@ -148,6 +151,19 @@ namespace MathContest
             SubtractRadioButton.Checked = false;
             MultiplyRadioButton.Checked = false;
             DivideRadioButton.Checked = false;
+            correctCount = 0;
+            incorrectCount = 0;
+            SummaryButton.Enabled = false;
+            ValidateFields();
+            GenerateProblem();
+            StudentAnswerTextBox.Clear();
+        }
+
+        private void NewStudent()
+        {
+            correctCount = 0;
+            incorrectCount = 0;
+            SummaryButton.Enabled = false;
         }
     }
 }

@@ -155,6 +155,7 @@
             // 
             FirstNumberTextBox.Location = new Point(6, 60);
             FirstNumberTextBox.Name = "FirstNumberTextBox";
+            FirstNumberTextBox.ReadOnly = true;
             FirstNumberTextBox.Size = new Size(200, 23);
             FirstNumberTextBox.TabIndex = 9;
             // 
@@ -162,6 +163,7 @@
             // 
             SecondNumberTextBox.Location = new Point(3, 139);
             SecondNumberTextBox.Name = "SecondNumberTextBox";
+            SecondNumberTextBox.ReadOnly = true;
             SecondNumberTextBox.Size = new Size(200, 23);
             SecondNumberTextBox.TabIndex = 10;
             // 
