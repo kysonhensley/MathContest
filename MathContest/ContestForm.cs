@@ -10,6 +10,8 @@ namespace MathContest
         }
 
         int correctAnswer = 0;
+        int correctCount = 0;
+        int incorrectCount = 0;
 
         private void ExitButton_Click(object sender, EventArgs e)
         {
@@ -104,7 +106,34 @@ namespace MathContest
 
         private void SubmitButton_Click(object sender, EventArgs e)
         {
+            if (!int.TryParse(StudentAnswerTextBox.Text, out int studentAnswer))
+            {
+                MessageBox.Show("Please enter whole number.");
+                return;
+            }
 
+            if (studentAnswer == correctAnswer)
+            {
+                MessageBox.Show("Your answer is correct");
+                correctCount++;
+            }
+            else
+            {
+                MessageBox.Show($"Your answer is incorrect. The correct answer is {correctAnswer}");
+                incorrectCount++;
+            }
+
+            SummaryButton.Enabled = true;
+            GenerateProblem();
+        }
+
+        private void SummaryButton_Click(object sender, EventArgs e)
+        {
+            string message = "";
+
+            message = NameTextBox.Text + ", grade " + GradeTextBox.Text + ", age " + AgeTextBox.Text + "\n" + "Correct: " + correctCount + "\n" + "Incorrect: " + incorrectCount;
+
+            MessageBox.Show(message, "Summary");
         }
     }
 }
