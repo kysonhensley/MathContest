@@ -1,4 +1,8 @@
-
+//Kyson Hensley
+//RCET2265
+//Spring 2026
+//RollOfTheDiceListBox Program
+//https://github.com/kysonhensley/MathContest.git
 
 namespace MathContest
 {
