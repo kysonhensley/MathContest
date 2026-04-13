@@ -135,5 +135,19 @@ namespace MathContest
 
             MessageBox.Show(message, "Summary");
         }
+
+        private void ClearButton_Click(object sender, EventArgs e)
+        {
+            NameTextBox.Clear();
+            AgeTextBox.Clear();
+            GradeTextBox.Clear();
+            NameTextBox.BackColor = SystemColors.Window;
+            AgeTextBox.BackColor = SystemColors.Window;
+            GradeTextBox.BackColor = SystemColors.Window;
+            AddRadioButton.Checked = true;
+            SubtractRadioButton.Checked = false;
+            MultiplyRadioButton.Checked = false;
+            DivideRadioButton.Checked = false;
+        }
     }
 }
