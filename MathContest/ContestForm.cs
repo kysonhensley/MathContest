@@ -70,7 +70,7 @@ namespace MathContest
             int numberTwo = 0;
 
             StudentAnswerTextBox.Clear();
-            
+
             Random random = new Random();
             numberOne = random.Next(1, 16);
             numberTwo = random.Next(1, numberOne + 1);
@@ -95,6 +95,16 @@ namespace MathContest
             {
                 correctAnswer = numberOne / numberTwo;
             }
+        }
+
+        private void AddRadioButton_CheckedChanged(object sender, EventArgs e)
+        {
+            GenerateProblem();
+        }
+
+        private void SubmitButton_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

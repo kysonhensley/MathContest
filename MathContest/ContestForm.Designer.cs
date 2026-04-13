@@ -221,6 +221,7 @@
             DivideRadioButton.TabIndex = 3;
             DivideRadioButton.Text = "Divide";
             DivideRadioButton.UseVisualStyleBackColor = true;
+            DivideRadioButton.CheckedChanged += AddRadioButton_CheckedChanged;
             // 
             // MultiplyRadioButton
             // 
@@ -231,6 +232,7 @@
             MultiplyRadioButton.TabIndex = 2;
             MultiplyRadioButton.Text = "Multiply";
             MultiplyRadioButton.UseVisualStyleBackColor = true;
+            MultiplyRadioButton.CheckedChanged += AddRadioButton_CheckedChanged;
             // 
             // SubtractRadioButton
             // 
@@ -241,18 +243,20 @@
             SubtractRadioButton.TabIndex = 1;
             SubtractRadioButton.Text = "Subtract";
             SubtractRadioButton.UseVisualStyleBackColor = true;
+            SubtractRadioButton.CheckedChanged += AddRadioButton_CheckedChanged;
             // 
             // AddRadioButton
             // 
             AddRadioButton.AutoSize = true;
             AddRadioButton.Checked = true;
-            AddRadioButton.Location = new Point(6, 42);
+            AddRadioButton.Location = new Point(6, 38);
             AddRadioButton.Name = "AddRadioButton";
             AddRadioButton.Size = new Size(47, 19);
             AddRadioButton.TabIndex = 0;
             AddRadioButton.TabStop = true;
             AddRadioButton.Text = "Add";
             AddRadioButton.UseVisualStyleBackColor = true;
+            AddRadioButton.CheckedChanged += AddRadioButton_CheckedChanged;
             // 
             // UserButtonsGroupBox
             // 
@@ -274,6 +278,7 @@
             SubmitButton.TabIndex = 3;
             SubmitButton.Text = "Submit";
             SubmitButton.UseVisualStyleBackColor = true;
+            SubmitButton.Click += SubmitButton_Click;
             // 
             // SummaryButton
             // 
