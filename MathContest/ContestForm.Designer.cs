@@ -282,6 +282,7 @@
             // 
             // SummaryButton
             // 
+            SummaryButton.Enabled = false;
             SummaryButton.Location = new Point(6, 190);
             SummaryButton.Name = "SummaryButton";
             SummaryButton.Size = new Size(188, 78);
