@@ -5,14 +5,18 @@ namespace MathContest
         public ContestForm()
         {
             InitializeComponent();
+            GenerateProblem();
             ValidateFields();
         }
+
+        int correctAnswer = 0;
 
         private void ExitButton_Click(object sender, EventArgs e)
         {
             this.Close();
         }
 
+        //locks submit button until name, age, and grade values are correct
         private void ValidateFields()
         {
             string name = "";
@@ -21,6 +25,7 @@ namespace MathContest
             bool gradeValid = int.TryParse(GradeTextBox.Text, out int grade) && grade >= 1 && grade <= 4;
 
             name = NameTextBox.Text;
+            //turns text boxes yellow if user doesnt put the correct value or format
             if (name == "")
             {
                 NameTextBox.BackColor = Color.LightYellow;
@@ -56,6 +61,40 @@ namespace MathContest
         private void NameTextBox_TextChanged(object sender, EventArgs e)
         {
             ValidateFields();
+        }
+
+        //generates 2 random numbers that are used for the problem. determine which type of problem selected
+        private void GenerateProblem()
+        {
+            int numberOne = 0;
+            int numberTwo = 0;
+
+            StudentAnswerTextBox.Clear();
+            
+            Random random = new Random();
+            numberOne = random.Next(1, 16);
+            numberTwo = random.Next(1, numberOne + 1);
+
+            FirstNumberTextBox.Text = numberOne.ToString();
+            SecondNumberTextBox.Text = numberTwo.ToString();
+
+
+            if (AddRadioButton.Checked)
+            {
+                correctAnswer = numberOne + numberTwo;
+            }
+            else if (SubtractRadioButton.Checked)
+            {
+                correctAnswer = numberOne - numberTwo;
+            }
+            else if (MultiplyRadioButton.Checked)
+            {
+                correctAnswer = numberOne * numberTwo;
+            }
+            else if (DivideRadioButton.Checked)
+            {
+                correctAnswer = numberOne / numberTwo;
+            }
         }
     }
 }
