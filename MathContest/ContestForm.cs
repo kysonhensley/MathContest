@@ -11,5 +11,22 @@ namespace MathContest
         {
             this.Close();
         }
+
+        private void ValidateFields()
+        {
+            string nameValid = "";
+            bool ageValid = true;
+            bool gradeValid = true;
+
+            nameValid = NameTextBox.Text;
+            if (nameValid == "")
+            {
+                NameTextBox.BackColor = Color.LightYellow;
+            }
+            else
+            {
+                NameTextBox.BackColor = Color.White;
+            }
+        }
     }
 }

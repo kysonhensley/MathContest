@@ -33,7 +33,7 @@
             StudentInformatinoGroupBox = new GroupBox();
             CurrentMathProblemGroupBox = new GroupBox();
             MathProblemTypeGroupBox = new GroupBox();
-            groupBox4 = new GroupBox();
+            UserButtonsGroupBox = new GroupBox();
             ClearButton = new Button();
             SummaryButton = new Button();
             SubmitButton = new Button();
@@ -57,7 +57,7 @@
             StudentInformatinoGroupBox.SuspendLayout();
             CurrentMathProblemGroupBox.SuspendLayout();
             MathProblemTypeGroupBox.SuspendLayout();
-            groupBox4.SuspendLayout();
+            UserButtonsGroupBox.SuspendLayout();
             SuspendLayout();
             // 
             // ExitButton
@@ -113,18 +113,17 @@
             MathProblemTypeGroupBox.TabStop = false;
             MathProblemTypeGroupBox.Text = "Math Problem Type";
             // 
-            // groupBox4
+            // UserButtonsGroupBox
             // 
-            groupBox4.Controls.Add(ExitButton);
-            groupBox4.Controls.Add(SubmitButton);
-            groupBox4.Controls.Add(SummaryButton);
-            groupBox4.Controls.Add(ClearButton);
-            groupBox4.Location = new Point(493, 12);
-            groupBox4.Name = "groupBox4";
-            groupBox4.Size = new Size(200, 376);
-            groupBox4.TabIndex = 2;
-            groupBox4.TabStop = false;
-            groupBox4.Text = "groupBox4";
+            UserButtonsGroupBox.Controls.Add(ExitButton);
+            UserButtonsGroupBox.Controls.Add(SubmitButton);
+            UserButtonsGroupBox.Controls.Add(SummaryButton);
+            UserButtonsGroupBox.Controls.Add(ClearButton);
+            UserButtonsGroupBox.Location = new Point(493, 12);
+            UserButtonsGroupBox.Name = "UserButtonsGroupBox";
+            UserButtonsGroupBox.Size = new Size(200, 376);
+            UserButtonsGroupBox.TabIndex = 2;
+            UserButtonsGroupBox.TabStop = false;
             // 
             // ClearButton
             // 
@@ -305,17 +304,17 @@
             ClientSize = new Size(705, 400);
             Controls.Add(CurrentMathProblemGroupBox);
             Controls.Add(MathProblemTypeGroupBox);
-            Controls.Add(groupBox4);
+            Controls.Add(UserButtonsGroupBox);
             Controls.Add(StudentInformatinoGroupBox);
             Name = "ContestForm";
-            Text = "Form1";
+            Text = "Math Contest";
             StudentInformatinoGroupBox.ResumeLayout(false);
             StudentInformatinoGroupBox.PerformLayout();
             CurrentMathProblemGroupBox.ResumeLayout(false);
             CurrentMathProblemGroupBox.PerformLayout();
             MathProblemTypeGroupBox.ResumeLayout(false);
             MathProblemTypeGroupBox.PerformLayout();
-            groupBox4.ResumeLayout(false);
+            UserButtonsGroupBox.ResumeLayout(false);
             ResumeLayout(false);
         }
 
@@ -331,7 +330,7 @@
         private Label SecondNumberLabel;
         private Label StudentAnswerLabel;
         private GroupBox MathProblemTypeGroupBox;
-        private GroupBox groupBox4;
+        private GroupBox UserButtonsGroupBox;
         private Button SubmitButton;
         private Button SummaryButton;
         private Button ClearButton;
